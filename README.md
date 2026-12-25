@@ -12,6 +12,8 @@ Works without internet. By EISSA.
 3. The app opens and shows this PC's code. Send that code to BuddyCheck: eissa@buddycheck.online
 4. You get a licence back. In the app press **Paste**, then **Switch on**.
 
-The ZIP also holds an illustrated guide (PDF).
+**New to this? [Open the download and installation guide](https://github.com/youssefeissapsn-sys/BuddyCheck-Compress/releases/latest/download/BuddyCheck-Compress-Download-and-Install.pdf)** (PDF, 4 pages, with pictures).
+
+The ZIP also holds the full illustrated guide to using the app (PDF).
 
 The app opens only with a licence from BuddyCheck.
